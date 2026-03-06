@@ -1,0 +1,32 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+dependencies.lock
+
+# SDK config (local, se regenera)
+sdkconfig
+sdkconfig.old
+
+# CMake temporales
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# IDE / editor files
+.vscode/
+.devcontainer/
+.ccls-cache/
+compile_commands.json   # si usas ccls o similar
+
+# Logs y temporales
+*.log
+*.bak
+*~
+__pycache__/
+*.pyc
+
+# Opcional: binarios finales (puedes quitar si quieres subir .bin/.elf para releases)
+*.bin
+*.elf
+*.map
